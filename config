@@ -22,3 +22,10 @@ Host dev
     User developer
     Port 2222
     IdentityFile ~/.ssh/dev_key
+
+# Второй сервер
+Host tools
+    HostName dev.example.com
+    User developer
+    Port 2222
+    IdentityFile ~/.ssh/dev_key
